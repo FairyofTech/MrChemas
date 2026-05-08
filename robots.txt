@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap (agrega la URL real cuando tengas dominio)
+Sitemap: https://mrchemas.com/sitemap.xml
